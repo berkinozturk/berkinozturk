@@ -3,8 +3,6 @@
 
 - 👀 Someone who creates projects by constantly learning new technologies.
 
-- 📫 How to reach me: <a href="mailto:beerkinozturk@gmail.com">Send an Email</a>
-
 - 🗣 I speak English, Ich rede Deutsch, hablo un poco de Español
 
 <h3 align="left">Connect with me:</h3>
